@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      background-color: #f2f2f2;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      width: 300px;
+      border: 1px solid #ddd;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 15px;
+      color: green;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    input:focus {
+      border-color: green;
+      outline: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: green;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: darkgreen;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h2>Login</h2>
+
+    <input style="width: 30vh;" type="text" id="email" placeholder="Elektron pochtani kiriting">
+    <input style="width: 30vh;" type="password" id="password" placeholder="Parolni kiriting">
+
+    <button id="saveBtn">Saqlash</button>
+  </div>
+
+  <script>
+    let email = document.getElementById("email");
+    let password = document.getElementById("password");
+    let saveBtn = document.getElementById("saveBtn");
+
+    saveBtn.addEventListener("click", function () {
+      console.log("Email:", email.value);
+      console.log("Password:", password.value);
+    });
+  </script>
+
+</body>
+</html>
